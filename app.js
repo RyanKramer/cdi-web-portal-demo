@@ -360,7 +360,7 @@
     }
 
     fb.style.color = 'var(--sage)';
-    fb.textContent = 'Thank you, ' + name + '. Your inquiry for ' + org + ' has been routed to CDI's ' + audience + ' Partnerships pipeline (HubSpot demo confirmation).';
+    fb.textContent = 'Thank you, ' + name + '. Your inquiry for ' + org + ' has been routed to CDI\'s ' + audience + ' Partnerships pipeline (HubSpot demo confirmation).';
     trackEvent('HubSpot', 'partnership_inquiry_submit', { audience, interest, org });
     trackEvent('GA4', 'generate_lead', { lead_segment: audience, program: interest });
     showToast('Partnership inquiry routed to HubSpot CRM');
@@ -425,7 +425,7 @@
       summary: 'Randomized controlled trial evidence demonstrating that students completing Perspectives show significant gains in accurately understanding and articulating moral perspectives different from their own.',
       takeaways: [
         'Gold-standard RCT design across collegiate student cohorts.',
-        'Validates behavioral science foundations of CDI's 6-module Perspectives curriculum.'
+        'Validates behavioral science foundations of CDI\'s 6-module Perspectives curriculum.'
       ]
     },
     {
