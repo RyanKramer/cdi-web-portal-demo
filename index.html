@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en" data-text-size="normal" data-contrast="normal" data-dyslexia="false" data-motion="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constructive Dialogue Institute — Website Redesign &amp; Partner Portal</title>
+  <meta name="description" content="Interactive website redesign and secure Partner Portal prototype for the Constructive Dialogue Institute, prepared by DynamicDuo LLC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility & Accessibility Bar -->
+  <div class="demo-banner" role="region" aria-label="Prototype controls and quick access">
+    <div class="container demo-banner-inner">
+      <div class="demo-banner-left">
+        <span class="demo-pill">Interactive RFP Prototype</span>
+        <span>Prepared for <strong>Constructive Dialogue Institute</strong> by DynamicDuo LLC</span>
+      </div>
+      <div class="utility-actions">
+        <button type="button" class="utility-btn" id="open-perspectives-modal">
+          <span>Perspectives Login</span>
+        </button>
+        <button type="button" class="utility-btn" id="open-portal-quick" data-nav="portal">
+          <span>Partner Portal</span>
+        </button>
+        <button type="button" class="utility-btn" id="a11y-toggle" aria-expanded="false" aria-controls="a11y-drawer">
+          <span>WCAG 2.1 AA Controls</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessibility Drawer -->
+  <aside id="a11y-drawer" class="a11y-drawer" role="dialog" aria-label="Accessibility controls">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+      <strong style="font-size:0.95rem;">Accessibility Controls (WCAG 2.1 AA)</strong>
+      <button type="button" class="btn btn-outline btn-sm" id="a11y-close" aria-label="Close accessibility controls">Close</button>
+    </div>
+    <div class="a11y-row">
+      <span>Text Size</span>
+      <div style="display:flex;gap:4px;">
+        <button type="button" class="btn btn-outline btn-sm a11y-size" data-size="normal">100%</button>
+        <button type="button" class="btn btn-outline btn-sm a11y-size" data-size="large">112%</button>
+        <button type="button" class="btn btn-outline btn-sm a11y-size" data-size="xl">125%</button>
+      </div>
+    </div>
+    <div class="a11y-row">
+      <label for="a11y-contrast">High-Contrast Mode</label>
+      <input type="checkbox" id="a11y-contrast" />
+    </div>
+    <div class="a11y-row">
+      <label for="a11y-dyslexia">Increased Letter &amp; Line Spacing</label>
+      <input type="checkbox" id="a11y-dyslexia" />
+    </div>
+    <div class="a11y-row">
+      <label for="a11y-motion">Reduce Motion</label>
+      <input type="checkbox" id="a11y-motion" />
+    </div>
+    <div style="padding-top:10px;display:flex;justify-content:flex-end;">
+      <button type="button" class="btn btn-ghost btn-sm" id="a11y-reset">Reset defaults</button>
+    </div>
+  </aside>
+
+  <!-- Main Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <span class="brand-mark" aria-hidden="true">CDI</span>
+        <span class="brand-text">
+          <span class="brand-name">Constructive Dialogue Institute</span>
+          <span class="brand-sub">Inquiry · Dialogue · Free Expression</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-tab is-active" data-nav="home" aria-current="page">Overview &amp; Solutions</button>
+        <button type="button" class="nav-tab" data-nav="research">Research &amp; Impact</button>
+        <button type="button" class="nav-tab" data-nav="press">Press &amp; Media</button>
+        <button type="button" class="nav-tab" data-nav="portal">Partner Portal</button>
+        <button type="button" class="nav-tab" data-nav="cms">CMS Studio Preview</button>
+      </nav>
+
+      <div class="header-cta">
+        <button type="button" class="btn btn-primary btn-sm" id="header-partner-cta">Start a Partnership</button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- VIEW 1: PUBLIC OVERVIEW & SOLUTIONS -->
+    <div id="view-home" class="view-section is-active" style="padding-top:0;">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Nonpartisan · Evidence-Based · Est. 2017</div>
+            <h1>Building cultures of inquiry, dialogue, and free expression.</h1>
+            <p class="hero-lead">
+              The Constructive Dialogue Institute partners with colleges, universities, high schools, and workplaces nationwide to equip leaders, educators, and students with behavioral-science-backed skills to engage across difference.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" id="hero-inquire-btn">Explore a Campus Partnership</button>
+              <button type="button" class="btn btn-secondary" data-nav="portal">Open Partner Portal Demo</button>
+              <button type="button" class="btn btn-outline" data-nav="research">Browse Research &amp; RCTs</button>
+            </div>
+
+            <div class="proof-strip" aria-label="CDI institutional impact metrics">
+              <div class="proof-item">
+                <strong>150+</strong>
+                <span>Colleges &amp; universities partnered nationwide</span>
+              </div>
+              <div class="proof-item">
+                <strong>3 RCTs</strong>
+                <span>Gold-standard randomized controlled trials</span>
+              </div>
+              <div class="proof-item">
+                <strong>2.5 hrs</strong>
+                <span>Flagship 6-module Perspectives blended program</span>
+              </div>
+              <div class="proof-item">
+                <strong>WCAG 2.1 AA</strong>
+                <span>Accessible, self-managed CMS &amp; partner portal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Audience-Centered Pathway Selector -->
+          <div class="pathway-card" aria-label="Audience pathway selector">
+            <div class="pathway-header">
+              <span class="pathway-label">Audience-Centered Navigation</span>
+              <span class="badge badge-indigo">Tailored Pathways</span>
+            </div>
+            <p style="margin:0 0 10px;font-size:0.88rem;color:var(--ink-muted);">Select your role to see recommended CDI programs, research, and next steps:</p>
+            <div class="pathway-pills" role="tablist" aria-label="Select your audience role" id="pathway-pills">
+              <button type="button" class="pathway-pill is-active" role="tab" aria-selected="true" data-audience="higher-ed">Higher Ed Leaders</button>
+              <button type="button" class="pathway-pill" role="tab" aria-selected="false" data-audience="faculty">Faculty &amp; Staff</button>
+              <button type="button" class="pathway-pill" role="tab" aria-selected="false" data-audience="high-school">High Schools</button>
+              <button type="button" class="pathway-pill" role="tab" aria-selected="false" data-audience="workplace">Workplaces</button>
+              <button type="button" class="pathway-pill" role="tab" aria-selected="false" data-audience="partner">Existing Partners</button>
+            </div>
+            <div class="pathway-body" id="pathway-output" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solutions & Programs Comparison Matrix -->
+      <section class="band" id="solutions-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">How Our Programs Work Together</div>
+              <h2>Clear solutions across every level of your institution</h2>
+              <p>Compare CDI's online blended learning, live facilitated workshops, senior leadership cohorts, and strategic advisory services to build a coherent campus or school-wide plan.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter programs by category" id="program-filters">
+            <button type="button" class="filter-chip is-active" data-cat="all">All Offerings</button>
+            <button type="button" class="filter-chip" data-cat="online">Online Learning</button>
+            <button type="button" class="filter-chip" data-cat="live">Live Programs</button>
+            <button type="button" class="filter-chip" data-cat="leadership">Leadership Development</button>
+            <button type="button" class="filter-chip" data-cat="advisory">Strategic Advisory</button>
+            <button type="button" class="filter-chip" data-cat="k12-workplace">High Schools &amp; Workplaces</button>
+          </div>
+
+          <div class="grid-3" id="program-grid"></div>
+        </div>
+      </section>
+
+      <!-- HubSpot Lead Capture & Partnership Inquiry -->
+      <section class="band band-alt" id="inquiry-section">
+        <div class="container inquiry-grid">
+          <div>
+            <div class="eyebrow">HubSpot-Connected Conversion Pathway</div>
+            <h2>Bring Constructive Dialogue to your institution</h2>
+            <p style="color:var(--ink-muted);margin:0 0 18px;">
+              Our Partnerships team works directly with provosts, student affairs leaders, faculty champions, and school principals to tailor Perspectives and live programming to your campus goals.
+            </p>
+            <div class="card" style="background:var(--surface);">
+              <h4 style="margin-bottom:4px;">Smart Lead Routing &amp; GA4 Tracking</h4>
+              <p style="font-size:0.86rem;">Submissions automatically route to the right HubSpot pipeline (Higher Ed, High Schools, Workplaces, or Press) with UTM attribution and GA4 conversion events.</p>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;">
+                <span class="badge badge-sage">HubSpot Forms API</span>
+                <span class="badge badge-indigo">GA4 Conversion Events</span>
+                <span class="badge badge-ochre">Spam Protected</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="card" id="hubspot-inquiry-form" novalidate>
+            <h3 style="margin-bottom:4px;">Request a Partnership Consultation</h3>
+            <p style="font-size:0.86rem;margin-bottom:6px;">Tell us about your institution and our Partnerships team will respond within two business days.</p>
+
+            <div class="form-grid-2">
+              <div>
+                <label class="field-label" for="inq-name">Full Name *</label>
+                <input class="input" id="inq-name" name="name" type="text" required placeholder="Dr. Jordan Ellis" />
+              </div>
+              <div>
+                <label class="field-label" for="inq-email">Institutional Email *</label>
+                <input class="input" id="inq-email" name="email" type="email" required placeholder="j.ellis@university.edu" />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label class="field-label" for="inq-org">Institution / Organization *</label>
+                <input class="input" id="inq-org" name="org" type="text" required placeholder="State University" />
+              </div>
+              <div>
+                <label class="field-label" for="inq-audience">Audience Segment *</label>
+                <select class="select" id="inq-audience" name="audience">
+                  <option value="Higher Education">Higher Education</option>
+                  <option value="High School / K-12">High School / K-12</option>
+                  <option value="Workplace / Civic Org">Workplace / Civic Organization</option>
+                  <option value="Press / Media">Press &amp; Media</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="inq-interest">Primary Program Interest</label>
+              <select class="select" id="inq-interest" name="interest">
+                <option value="Perspectives Campus Package">Perspectives Blended Learning (Campus Package)</option>
+                <option value="Live Programs for Faculty & Staff">Live Programs for Faculty &amp; Staff</option>
+                <option value="Live Programs for Student Leaders">Live Programs for Student Leaders</option>
+                <option value="Senior Leadership Programs">Senior Leadership Programs</option>
+                <option value="Strategic Advisory Services">Strategic Advisory Services</option>
+                <option value="High School / Workplace Suite">High School or Workplace Suite</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="field-label" for="inq-notes">Goals or Timeline (Optional)</label>
+              <textarea class="textarea" id="inq-notes" name="notes" rows="3" placeholder="e.g., Fall 2027 incoming orientation for 2,400 first-year students..."></textarea>
+            </div>
+
+            <div id="inquiry-feedback" aria-live="polite" style="font-size:0.88rem;font-weight:600;"></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+              <span style="font-size:0.78rem;color:var(--ink-soft);">Routes to HubSpot CRM · Fires <code>partnership_inquiry_submit</code></span>
+              <button type="submit" class="btn btn-primary">Send Partnership Inquiry</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- VIEW 2: RESEARCH & IMPACT LIBRARY -->
+    <div id="view-research" class="view-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Research Leadership &amp; Evidence</div>
+            <h2>Publications, Playbooks &amp; Impact Research</h2>
+            <p>Search CDI's peer-reviewed studies, randomized controlled trials, white papers, and practical campus playbooks.</p>
+          </div>
+          <span class="badge badge-indigo" id="research-count">6 Publications</span>
+        </div>
+
+        <div class="search-row">
+          <div>
+            <label class="field-label" for="res-search">Search research &amp; authors</label>
+            <input type="search" id="res-search" class="input" placeholder="Search by title, author, AI, career, RCT..." />
+          </div>
+          <div>
+            <label class="field-label" for="res-topic">Topic</label>
+            <select id="res-topic" class="select">
+              <option value="all">All Topics</option>
+              <option value="Higher Ed">Higher Education</option>
+              <option value="Perspectives RCT">Perspectives RCTs</option>
+              <option value="AI & Dialogue">AI &amp; Dialogue</option>
+              <option value="Campus Events">Campus Events &amp; Facilitation</option>
+              <option value="Career Readiness">Career Readiness</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="res-format">Format</label>
+            <select id="res-format" class="select">
+              <option value="all">All Formats</option>
+              <option value="White Paper">White Paper</option>
+              <option value="Playbook">Practical Playbook</option>
+              <option value="Peer-Reviewed Study">Peer-Reviewed Study</option>
+              <option value="Research Brief">Research Brief</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-3" id="research-grid"></div>
+
+        <div class="evidence-box">
+          <div>
+            <div class="eyebrow" style="color:#FFD97D;">Validated by Behavioral Science</div>
+            <h3>Rigorous evaluation behind every campus program</h3>
+            <p>Founded by Jonathan Haidt and Caroline Mehl in 2017, CDI pairs practical campus implementation with empirical measurement—helping institutions demonstrate real gains in intellectual humility and cross-partisan dialogue.</p>
+            <button type="button" class="btn btn-primary" id="evidence-cta">Request Research Briefing</button>
+          </div>
+          <div class="evidence-metrics">
+            <div class="evidence-stat">
+              <strong>3 RCTs</strong>
+              <span>Randomized controlled trials validating Perspectives outcomes</span>
+            </div>
+            <div class="evidence-stat">
+              <strong>Stanford</strong>
+              <span>Winner of the Stanford Democracy Challenge</span>
+            </div>
+            <div class="evidence-stat">
+              <strong>150+</strong>
+              <span>Partner campuses contributing longitudinal feedback</span>
+            </div>
+            <div class="evidence-stat">
+              <strong>+34%</strong>
+              <span>Illustrative partner gain in dialogue confidence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 3: PRESS & MEDIA CENTER -->
+    <div id="view-press" class="view-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Dedicated Press &amp; Media Hub</div>
+            <h2>Media Inquiries, Experts &amp; Institutional Fact Sheet</h2>
+            <p>Direct access for journalists, higher-ed reporters, and event organizers seeking CDI research commentary, press releases, and verified brand assets.</p>
+          </div>
+          <button type="button" class="btn btn-secondary" id="download-media-kit">Download Media Kit (.txt)</button>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:28px;">
+          <div class="card">
+            <span class="badge badge-crimson" style="align-self:flex-start;">Media Contacts</span>
+            <h3>Press &amp; Speaking Desk</h3>
+            <p>For interview requests, data verification, or commentary on campus free expression, polarization, and civic education, contact our Communications team directly.</p>
+            <div style="background:var(--surface-subtle);padding:14px;border-radius:var(--radius-sm);border:1px solid var(--border);font-size:0.88rem;">
+              <div><strong>Email:</strong> press@constructivedialogue.org</div>
+              <div><strong>Response SLA:</strong> Same business day for deadline inquiries</div>
+              <div><strong>Quick Facts:</strong> 501(c)(3) Nonpartisan · Founded 2017 · 150+ Campus Partners</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="press-inquiry-btn">Submit Press Request</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="badge badge-indigo" style="align-self:flex-start;">Recent Press Releases</span>
+            <h3>Latest CDI Announcements</h3>
+            <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:10px;font-size:0.9rem;color:var(--ink-muted);">
+              <li><strong style="color:var(--ink);">Apr 2026:</strong> New CDI brief links constructive dialogue skills directly to post-graduation career readiness.</li>
+              <li><strong style="color:var(--ink);">Mar 2026:</strong> CDI releases white paper examining how generative AI supports—and complicates—student dialogue skills.</li>
+              <li><strong style="color:var(--ink);">Oct 2025:</strong> Playbook published for university presidents on transforming campus speaker events into civic learning forums.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+          <h3 style="margin:0;">CDI Research &amp; Program Experts</h3>
+          <div class="filter-bar" style="margin:0;" id="expert-filters">
+            <button type="button" class="filter-chip is-active" data-topic="all">All Experts</button>
+            <button type="button" class="filter-chip" data-topic="Research & RCTs">Research &amp; RCTs</button>
+            <button type="button" class="filter-chip" data-topic="Campus Leadership">Campus Leadership</button>
+            <button type="button" class="filter-chip" data-topic="Facilitation">Facilitation &amp; Events</button>
+          </div>
+        </div>
+        <div class="grid-3" id="experts-grid"></div>
+      </div>
+    </div>
+
+    <!-- VIEW 4: SECURE PARTNER PORTAL -->
+    <div id="view-portal" class="view-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Secure Login-Protected Resource Library</div>
+            <h2>CDI Partner Portal</h2>
+            <p>Role-based access to Perspectives curriculum toolkits, implementation guides, brand assets, and cohort engagement metrics—administered easily by CDI staff without developer help.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" id="toggle-staff-admin">CDI Staff Admin View</button>
+            <button type="button" class="btn btn-primary btn-sm" id="portal-auth-toggle">Sign Out (Demo)</button>
+          </div>
+        </div>
+
+        <!-- Logged-Out Gate (shown when user toggles Sign Out) -->
+        <div id="portal-login-gate" class="card" style="display:none;max-width:520px;margin:24px auto;text-align:center;">
+          <span class="badge badge-indigo" style="align-self:center;">Protected Partner Access</span>
+          <h3>Sign in to the CDI Partner Portal</h3>
+          <p>Access is provisioned by partner type and active program package (Campus Package, Faculty Facilitator, or Workplace Partner). Select a demo role below to enter:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;margin-top:8px;">
+            <button type="button" class="btn btn-primary portal-signin-role" data-role="campus-admin">Sign in as Campus Admin (Midwest State Univ.)</button>
+            <button type="button" class="btn btn-secondary portal-signin-role" data-role="faculty">Sign in as Faculty Facilitator (Pacific Valley College)</button>
+            <button type="button" class="btn btn-outline portal-signin-role" data-role="workplace">Sign in as Workplace Partner (Civic Health Partners)</button>
+          </div>
+        </div>
+
+        <!-- Logged-In Portal Workspace -->
+        <div id="portal-workspace" class="portal-shell">
+          <div class="portal-topbar">
+            <div class="portal-user">
+              <div class="avatar" id="portal-avatar">EM</div>
+              <div>
+                <div style="font-weight:700;font-size:1rem;" id="portal-user-name">Dr. Elena Morales</div>
+                <div style="font-size:0.8rem;color:#D0DCED;" id="portal-user-meta">Campus Admin · Midwest State University · Campus Package + Advisory</div>
+              </div>
+            </div>
+            <div class="role-switcher" role="group" aria-label="Switch simulated partner role">
+              <span style="font-size:0.74rem;color:#C4D2E8;margin-right:4px;">Simulate Role:</span>
+              <button type="button" class="role-btn is-active" data-role="campus-admin">Campus Admin</button>
+              <button type="button" class="role-btn" data-role="faculty">Faculty Facilitator</button>
+              <button type="button" class="role-btn" data-role="workplace">Workplace Partner</button>
+            </div>
+          </div>
+
+          <div class="portal-body">
+            <!-- Staff Admin Preview Banner (toggled) -->
+            <div id="staff-admin-panel" style="display:none;background:var(--ochre-tint);border:1px solid var(--ochre);border-radius:var(--radius-md);padding:16px;margin-bottom:22px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
+                <strong style="color:var(--ink);">CDI Staff Access Administration (No Developer Needed)</strong>
+                <span class="badge badge-ochre">Role-Based Permissions</span>
+              </div>
+              <p style="margin:0 0 10px;font-size:0.86rem;color:var(--ink-muted);">CDI Partnerships staff assign partner accounts to program tiers with one click. Resources automatically inherit visibility rules by partner type and active package.</p>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;font-size:0.82rem;">
+                <div style="background:#fff;padding:10px;border-radius:6px;border:1px solid var(--border);"><strong>Campus Admin:</strong> All 6 toolkits + Campus Analytics + Executive Playbooks</div>
+                <div style="background:#fff;padding:10px;border-radius:6px;border:1px solid var(--border);"><strong>Faculty Facilitator:</strong> Perspectives Syllabus, LMS Cartridges &amp; Discussion Guides</div>
+                <div style="background:#fff;padding:10px;border-radius:6px;border:1px solid var(--border);"><strong>Workplace Partner:</strong> Workplace Dialogue Guides, Team Kits &amp; HR Metrics</div>
+              </div>
+            </div>
+
+            <!-- KPI Strip -->
+            <div class="kpi-row" id="portal-kpis"></div>
+
+            <div class="portal-grid">
+              <!-- Toolkits & Implementation Library -->
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+                  <h3 style="margin:0;">Perspectives Toolkits &amp; Implementation Assets</h3>
+                  <span class="badge badge-sage" id="portal-access-badge">6 of 6 Unlocked</span>
+                </div>
+                <div style="display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;">
+                  <input type="search" id="portal-search" class="input" style="flex:1 1 200px;" placeholder="Filter toolkits, syllabi, LMS guides..." aria-label="Filter partner resources" />
+                  <select id="portal-cat" class="select" style="flex:0 1 180px;" aria-label="Filter by resource category">
+                    <option value="all">All Categories</option>
+                    <option value="Curriculum">Perspectives Curriculum</option>
+                    <option value="Implementation">Launch &amp; LMS Guides</option>
+                    <option value="Communications">Campus Comms Kit</option>
+                    <option value="Workplace">Workplace Dialogue</option>
+                  </select>
+                </div>
+                <div class="toolkit-list" id="portal-toolkits"></div>
+              </div>
+
+              <!-- Cohort Completion & Engagement Dashboard -->
+              <div class="funnel-panel">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                  <div>
+                    <h3 style="margin:0;font-size:1.15rem;">Cohort Completion Dashboard</h3>
+                    <span style="font-size:0.78rem;color:var(--ink-soft);">Perspectives 6-Module Progress</span>
+                  </div>
+                  <button type="button" class="btn btn-outline btn-sm" id="export-cohort-csv">Export CSV</button>
+                </div>
+                <div style="margin-bottom:14px;">
+                  <label class="field-label" for="cohort-select">Active Cohort</label>
+                  <select id="cohort-select" class="select"></select>
+                </div>
+                <div id="cohort-funnel"></div>
+                <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--border);font-size:0.82rem;color:var(--ink-muted);" id="cohort-insight"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW 5: CMS STUDIO PREVIEW -->
+    <div id="view-cms" class="view-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Self-Managed Content Architecture</div>
+            <h2>Marketing &amp; Communications CMS Preview</h2>
+            <p>Demonstrating how CDI staff independently publish programs, research publications, landing pages, and webinars—without a web development retainer.</p>
+          </div>
+          <span class="badge badge-sage">Payload CMS / Next.js Architecture</span>
+        </div>
+
+        <div class="cms-grid">
+          <div class="cms-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin:0;">Reusable Template Editor</h3>
+              <span class="badge badge-indigo">Role: MarComms Editor</span>
+            </div>
+            <div class="form-stack">
+              <div>
+                <label class="field-label" for="cms-template">Page Template</label>
+                <select id="cms-template" class="select">
+                  <option value="research">Research Publication</option>
+                  <option value="program">Program Landing Page</option>
+                  <option value="webinar">Upcoming Webinar / Event</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="cms-title">Headline</label>
+                <input id="cms-title" class="input" type="text" value="Measuring Campus Dialogue Outcomes Across 150+ Institutions" />
+              </div>
+              <div>
+                <label class="field-label" for="cms-author">Author / Program Owner</label>
+                <input id="cms-author" class="input" type="text" value="CDI Research &amp; Evaluation Team · Spring 2027" />
+              </div>
+              <div>
+                <label class="field-label" for="cms-summary">Executive Summary</label>
+                <textarea id="cms-summary" class="textarea" rows="3">A practical synthesis of multi-campus Perspectives completion data, showing measurable gains in student curiosity, viewpoint diversity, and constructive disagreement.</textarea>
+              </div>
+              <div class="form-grid-2">
+                <div>
+                  <label class="field-label" for="cms-audience">Target Audience Tag</label>
+                  <select id="cms-audience" class="select">
+                    <option value="Higher Ed Leaders">Higher Ed Leaders</option>
+                    <option value="Faculty & Staff">Faculty &amp; Staff</option>
+                    <option value="High Schools">High Schools</option>
+                    <option value="Press & Media">Press &amp; Media</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="cms-cta">HubSpot CTA Block</label>
+                  <select id="cms-cta" class="select">
+                    <option value="Request Campus Package">Request Campus Package</option>
+                    <option value="Download Research Brief">Download Research Brief</option>
+                    <option value="Register for Live Webinar">Register for Live Webinar</option>
+                  </select>
+                </div>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;padding-top:6px;">
+                <button type="button" class="btn btn-primary btn-sm" id="cms-publish-btn">Publish to Staging Preview</button>
+                <span style="font-size:0.8rem;color:var(--ink-soft);align-self:center;">Auto-generates SEO schema, OpenGraph tags &amp; 301 redirect check</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cms-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin:0;">Live Rendered Component Preview</h3>
+              <span class="badge badge-ochre" id="cms-status-badge">Draft · Instant Preview</span>
+            </div>
+            <div class="preview-frame" id="cms-preview-output"></div>
+            <div style="margin-top:16px;padding:12px;background:var(--surface-subtle);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:0.8rem;color:var(--ink-muted);">
+              <strong>Built-in Editorial Guardrails:</strong> Automatic heading hierarchy checks (WCAG 2.1 AA), required image alt-text validation, HubSpot form block picker, and multi-editor approval workflows (Author → Reviewer → Publish).
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Developer GA4 & HubSpot Telemetry Inspector -->
+  <div class="telemetry-bar" role="region" aria-label="GA4 and HubSpot tracking preview">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <strong>Analytics &amp; CRM Verification:</strong> Live simulated GA4 + HubSpot event stream (<span id="telemetry-count">0</span> events captured this session)
+        </div>
+        <button type="button" class="utility-btn" id="telemetry-toggle">Inspect Live Events</button>
+      </div>
+      <div class="telemetry-log" id="telemetry-log" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Constructive Dialogue Institute</h4>
+          <p>A nonpartisan 501(c)(3) nonprofit equipping institutions with evidence-based dialogue skills since 2017. Prototype redesigned by <strong>DynamicDuo LLC</strong>.</p>
+        </div>
+        <div>
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#solutions-section" data-nav="home">Perspectives Blended Learning</a></li>
+            <li><a href="#solutions-section" data-nav="home">Live Faculty &amp; Student Programs</a></li>
+            <li><a href="#solutions-section" data-nav="home">Senior Leadership &amp; Advisory</a></li>
+            <li><a href="#solutions-section" data-nav="home">High Schools &amp; Workplaces</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#research" data-nav="research">Publications &amp; RCTs</a></li>
+            <li><a href="#press" data-nav="press">Press &amp; Media Center</a></li>
+            <li><a href="#portal" data-nav="portal">Secure Partner Portal</a></li>
+            <li><a href="#cms" data-nav="cms">CMS Studio Preview</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>RFP Proposal</h4>
+          <ul>
+            <li>Prepared by DynamicDuo LLC</li>
+            <li>WCAG 2.1 AA Accessible</li>
+            <li>Craft CMS → Modern Headless CMS</li>
+            <li>HubSpot + GA4 + Partner Auth</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Interactive Proposal Demonstration for Constructive Dialogue Institute · Prepared December 2026</span>
+        <span>DynamicDuo LLC · ryan@dynamicduo.io</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Perspectives Login Modal -->
+  <div class="modal-backdrop" id="perspectives-modal" role="dialog" aria-modal="true" aria-labelledby="persp-modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="badge badge-indigo">Optional Scope: Perspectives Entry Point</span>
+          <h3 id="persp-modal-title" style="margin-top:6px;">Log in to Perspectives Learning Platform</h3>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm modal-close" data-close="perspectives-modal">Close</button>
+      </div>
+      <p style="font-size:0.9rem;color:var(--ink-muted);margin-top:0;">
+        Students, faculty, and learners can reach Perspectives via a clear branded entry point—supporting direct redirect, institutional SSO (SAML/OIDC), or LTI launch from Canvas/Blackboard.
+      </p>
+      <div class="form-stack" style="margin-top:14px;">
+        <div>
+          <label class="field-label" for="persp-email">Campus or Institutional Email</label>
+          <input id="persp-email" class="input" type="email" placeholder="student@university.edu" />
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" id="persp-sso-btn">Continue with Institutional SSO</button>
+          <button type="button" class="btn btn-outline" id="persp-direct-btn">Direct Perspectives Portal →</button>
+        </div>
+        <div id="persp-feedback" style="font-size:0.86rem;color:var(--sage);font-weight:600;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Generic Detail / Executive Summary Modal -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="badge badge-crimson" id="detail-modal-badge">Publication</span>
+          <h3 id="detail-modal-title" style="margin-top:6px;">Title</h3>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm modal-close" data-close="detail-modal">Close</button>
+      </div>
+      <div id="detail-modal-body" style="font-size:0.92rem;color:var(--ink-muted);"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
