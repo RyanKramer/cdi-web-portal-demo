@@ -978,3 +978,28 @@ h4 { font-size: 1.05rem; font-weight: 700; font-family: var(--font-sans); }
   .card { padding: 18px; }
   .btn { white-space: normal; text-align: center; }
 }
+
+/* ==================== MOBILE HEADER / NAV POLISH ==================== */
+@media (max-width: 768px) {
+  .header-inner { gap: 10px; flex-wrap: nowrap; }
+  .brand { flex-shrink: 1; min-width: 0; }
+  .brand-text { min-width: 0; }
+  .header-cta { margin-left: auto; flex-shrink: 0; }
+  .mobile-menu-btn {
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 72px;
+    padding: 8px 14px;
+  }
+  .main-nav { z-index: 60; padding: 10px 16px 16px; }
+  .main-nav .nav-tab { min-height: 48px; text-align: left; white-space: normal; font-size: 1rem; padding: 12px 14px; }
+  .demo-banner-inner { padding-top: 6px; padding-bottom: 6px; gap: 6px; }
+  .demo-banner-left { font-size: 0.8rem; }
+  .utility-actions { gap: 6px; flex-wrap: wrap; }
+  .utility-btn { min-height: 34px; padding: 5px 10px; font-size: 0.78rem; }
+}
+@media (max-width: 380px) {
+  .brand-name { font-size: 0.95rem; }
+  .brand { gap: 8px; }
+}

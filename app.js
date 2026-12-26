@@ -44,7 +44,7 @@
     const menuBtn = document.getElementById('mobile-menu-btn');
     if (nav && nav.classList.contains('is-open')) {
       nav.classList.remove('is-open');
-      if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+      if (menuBtn) { menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.textContent = 'Menu'; }
     }
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -68,6 +68,7 @@
     mobileBtn.addEventListener('click', () => {
       const open = mainNav.classList.toggle('is-open');
       mobileBtn.setAttribute('aria-expanded', String(open));
+      mobileBtn.textContent = open ? 'Close' : 'Menu';
     });
   }
 
