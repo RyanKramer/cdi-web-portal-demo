@@ -1003,3 +1003,14 @@ h4 { font-size: 1.05rem; font-weight: 700; font-family: var(--font-sans); }
   .brand-name { font-size: 0.95rem; }
   .brand { gap: 8px; }
 }
+
+
+/* Quality-bar polish: accessible form errors */
+.form-error-summary {
+  background: #FEF2F2; border: 2px solid #991B1B; color: #7F1D1D;
+  border-radius: 6px; padding: 0.85rem 1rem; margin-bottom: 1rem; font-size: 0.9rem;
+}
+.form-error-summary ul { margin: 0.4rem 0 0 1.2rem; padding: 0; }
+.form-error-summary a { color: #7F1D1D; font-weight: 600; }
+[aria-invalid="true"] { border-color: #B91C1C !important; box-shadow: 0 0 0 2px rgba(185,28,28,0.18); }
+.field-error-msg { color: #991B1B; font-size: 0.82rem; font-weight: 600; margin-top: 0.25rem; display: block; }
